@@ -1,1 +1,0 @@
-![](http://www.matcl.com/48gi.jpg)
